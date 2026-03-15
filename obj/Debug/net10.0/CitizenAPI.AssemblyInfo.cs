@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CitizenAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8273c562376de47278632ef45ad42037b2dcbbe5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89213a07f0883f572ddf1a702264f9f05d0aa41e")]
 [assembly: System.Reflection.AssemblyProductAttribute("CitizenAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CitizenAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
